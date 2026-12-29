@@ -46,3 +46,29 @@
 @media(hover:hover){.service-card:hover{transform:translateY(-2px)}}
 @media(max-width:760px){.hero-art{overflow:hidden}.section-heading{gap:20px}.contact-panel{gap:32px}.contact-side{max-width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+
+/* Guided project planner and real portfolio branding */
+.project-logo-link{display:flex;text-decoration:none;cursor:pointer}
+.portfolio-logo{display:block;width:min(68%,330px);max-height:145px;object-fit:contain;position:relative;z-index:1;filter:drop-shadow(0 10px 18px rgba(42,34,44,.08))}
+.project-link{display:inline-flex;gap:12px;align-items:center;margin-top:22px;padding-bottom:7px;border-bottom:1px solid #b6a9bd;font-size:11px;font-weight:700;color:#5e5069}
+.project-link span{color:#927da4}
+.project-intake{padding:0 0 120px}
+.intake-card{background:#fbfaf8;border:1px solid var(--line);padding:38px}
+.form-intro{padding-bottom:24px;margin-bottom:28px;border-bottom:1px solid var(--line)}
+.form-kicker{font-size:8px;letter-spacing:1.8px;font-weight:700;color:#927fa3}
+.form-intro p{font-size:13px;color:#77747c;line-height:1.8;margin:10px 0 0}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:23px 25px}
+.form-grid>label,.form-grid fieldset{display:flex;flex-direction:column;gap:10px;font-size:11px;font-weight:700;color:#514d55}
+.form-grid input:not([type=checkbox]),.form-grid textarea,.form-grid select{width:100%;border:1px solid #ded9e1;background:#fff;padding:13px 14px;font:400 12px var(--sans);color:var(--ink);border-radius:2px;outline:none}
+.form-grid input:focus,.form-grid textarea:focus,.form-grid select:focus{border-color:#9885a9;box-shadow:0 0 0 3px #eee8f2}
+.form-grid textarea{resize:vertical;line-height:1.6}
+.form-grid fieldset{border:1px solid #e2dde5;padding:16px 17px;gap:12px}
+.form-grid legend{padding:0 6px}
+.form-grid .check-option{display:flex;align-items:center;gap:9px;font-weight:500;color:#77747c}
+.check-option input{accent-color:#8c789e}
+.full-field{grid-column:1/-1}
+.form-submit{border-top:1px solid var(--line);margin-top:28px;padding-top:24px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.form-submit p{font-size:10px;line-height:1.7;color:#918b95;max-width:440px;margin:0}
+.form-submit button:disabled{opacity:.55;cursor:not-allowed;transform:none}
+@media(max-width:760px){.project-intake{padding-bottom:85px}.intake-card{padding:24px 18px}.form-grid{grid-template-columns:1fr;gap:18px}.full-field{grid-column:auto}.form-submit{align-items:flex-start;flex-direction:column}.portfolio-logo{max-width:78%;max-height:120px}}
