@@ -29,3 +29,7 @@
 .project-details .approval-note{border-top:1px solid var(--line);padding-top:13px;margin-top:17px;font-size:10px;color:#9a805e}
 .contact-coming-soon{display:inline-block;border:1px solid #625b69;padding:12px 14px;font-size:8px;letter-spacing:1.5px;font-weight:700;color:#c8bad6}
 @media(max-width:760px){.about{padding-top:80px;padding-bottom:85px;grid-template-columns:1fr;gap:28px}.about-mark{width:100px;height:100px;font-size:65px}.about-copy h2{font-size:39px}.project-grid{grid-template-columns:1fr}.project-visual{height:215px}.project-details{padding:22px}.project-meta{align-items:flex-start}.project-status.pending{max-width:48%;line-height:1.5}}
+
+.contact-email{display:inline-flex;align-items:center;gap:14px;color:#e9e1ef;font:600 13px var(--sans);padding:0 0 8px;border-bottom:1px solid #8c7e98;margin:0 0 18px;position:relative;z-index:2}
+.contact-email span{color:#c5b3d8}
+.contact-email:hover{color:#cbb9dd}
