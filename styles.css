@@ -33,3 +33,16 @@
 .contact-email{display:inline-flex;align-items:center;gap:14px;color:#e9e1ef;font:600 13px var(--sans);padding:0 0 8px;border-bottom:1px solid #8c7e98;margin:0 0 18px;position:relative;z-index:2}
 .contact-email span{color:#c5b3d8}
 .contact-email:hover{color:#cbb9dd}
+
+/* Accessibility, polish and responsive refinements */
+.skip-link{position:fixed;left:16px;top:12px;z-index:30;padding:12px 16px;background:#202024;color:#fff;transform:translateY(-160%);transition:transform .18s ease}
+.skip-link:focus{transform:translateY(0)}
+:focus-visible{outline:2px solid #907aa8;outline-offset:4px}
+::selection{background:#d9cde5;color:#242127}
+.service-card,.project-card{transition:background .22s ease,transform .22s ease,box-shadow .22s ease}
+.project-card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(37,31,43,.07)}
+.project-visual:after{content:"";position:absolute;inset:12px;border:1px solid rgba(255,255,255,.35);pointer-events:none}
+.project-monogram,.therapy-symbol{position:relative;z-index:1}
+@media(hover:hover){.service-card:hover{transform:translateY(-2px)}}
+@media(max-width:760px){.hero-art{overflow:hidden}.section-heading{gap:20px}.contact-panel{gap:32px}.contact-side{max-width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
